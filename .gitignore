@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.log
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Secrets / configs
+.env
+*.key
+*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# Local data/output
+*.sqlite
+*.db
+*.csv
+test_results.csv
